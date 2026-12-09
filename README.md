@@ -4,6 +4,13 @@
 
 **关键词**：动效模板 · motion-templates · AI Agent · Skill · 工作流 · 自动化 · Claude Code · AI workflow
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：模板改参数，动效服务信息层级。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
